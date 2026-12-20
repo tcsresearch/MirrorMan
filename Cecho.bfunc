@@ -2,7 +2,11 @@
 
 ## This is the latest and greatest version of Cecho, as of December 2025. ##
 Cecho_Version="25.12"
-#
+
+# shellcheck source=/dev/null
+# shellcheck disable=SC2221.SC2222
+
+
 cecho() {
         local code="\033["
         case "$1" in
