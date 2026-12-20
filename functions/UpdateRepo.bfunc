@@ -120,10 +120,10 @@ function ShowExcludes() {
 
 function Perform_ClearExcludes() {
 	echo "Clearing Excludes Variables..."
-	$Excludes=""
-	$FedoraExcludes_Filtered=""
-	$FedoraExcludes_Filtered2=""
-	$FedoraExcludes_Filtered2_Commas= ""
+	Excludes=""
+	FedoraExcludes_Filtered=""
+	FedoraExcludes_Filtered2=""
+	FedoraExcludes_Filtered2_Commas=""
 	# echo "All Excludes Variables Cleared Successfully."
 	# echo " "
 }
