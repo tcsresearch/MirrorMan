@@ -130,10 +130,10 @@ function Perform_ClearExcludes() {
 
 function Confirm_ClearExcludes() {
         echo "Checking Excludes Variables..."
-        ConfirmVar_Empty $Excludes
-        ConfirmVar_Empty $FedoraExcludes_Filtered
-        ConfirmVar_Empty $FedoraExcludes_Filtered2
-        ConfirmVar_Empty $FedoraExcludes_Filtered2_Commas
+        ConfirmVar_Empty "$Excludes"
+        ConfirmVar_Empty "$FedoraExcludes_Filtered"
+        ConfirmVar_Empty "$FedoraExcludes_Filtered2"
+        ConfirmVar_Empty "$FedoraExcludes_Filtered2_Commas"
         echo "All Excludes Variables Cleared Successfully."
         echo " "
 }
