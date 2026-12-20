@@ -42,7 +42,7 @@ function ShowVars(){
 ## Update Repo ##
 function UpdateRepo() {
 	cecho blue "#####----- Updating Repo: $repoid: -----#####"
-	$prog $cmdlines --repoid=$1
+	$prog "$cmdlines" --repoid=$1
 	cecho green "#####----- Repo $repoid Updated. -----#####"
 }
 
