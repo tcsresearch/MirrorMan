@@ -21,10 +21,10 @@ StatusLineString='Status: '
 function StatusLine {
 	numlines=$(tput lines)
 numcols=$(tput cols)
-numcols=$(expr $numcols - 1)
-separator_line=$(for i in $(seq 0 $numcols);do printf "%s" "-";done;printf "\n")
-tput cup $numlines
-echo $separator_line
+numcols=$(expr "$numcols" - 1)
+separator_line=$(for i in $(seq 0 "$numcols");do printf "%s" "-";done;printf "\n")
+tput cup "$numlines"
+echo "$separator_line"
 echo "Status Line String: None"
 # echo "$StatusLineString"
 }
@@ -36,13 +36,13 @@ echo "Status Line String: None"
 
 ## Fedora ##
 # TODO: Insert $StatusLineString here w/ function call 
-$prog $cmdlines --repoid=fedora
-# $prog $cmdlines --repoid=rpmfusion-free-updates
+$prog "$cmdlines" --repoid=fedora
+# $prog "$cmdlines" --repoid=rpmfusion-free-updates
 # reposync -n -m --delete --download-metadata --repoid=rpmfusion-free
 
 ## Fedora Updates ##
-$prog $cmdlines --repoid=updates
-# $prog $cmdlines --repoid=rpmfusion-nonfree-updates
+$prog "$cmdlines" --repoid=updates
+# $prog "$cmdlines" --repoid=rpmfusion-nonfree-updates
 
 # reposync -n -m --delete --download-metadata --repoid=rpmfusion-free-updates
 # reposync -n -m --delete --download-metadata --repoid=rpmfusion-nonfree-updates
