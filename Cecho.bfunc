@@ -4,7 +4,7 @@
 Cecho_Version="25.12"
 
 # shellcheck source=/dev/null
-# shellcheck disable=SC2221.SC2222
+# shellcheck disable=SC2221,SC2222
 
 
 cecho() {
