@@ -1,4 +1,4 @@
-#/bin/bash
+#!/bin/env bash
 ## Cecho (Formerly NewCecho) with added colors and misc. fixes.
 # Last Updated: Jan 30, 2026
 
