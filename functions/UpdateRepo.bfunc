@@ -12,18 +12,18 @@
 function PopulateExcludesFromFile(){
 # This function reads the configured file, and populates the contents of the excludes variables with them.
 
-# ExcludesFolder="~/dnf5-repos/Fedora/excludes"
+# ExcludesFolder="$HOME/dnf5-repos/Fedora/excludes"
 
 # excludes=$FedoraExcludesList_Filtered2
   Excludes="$ExcludesFolder/$FedoraExcludesList_Filtered2_Commas"
 
-  FedoraExcludesList_Filtered="$(<$ExcludesFolder/excludes-filtered.list)"
+  FedoraExcludesList_Filtered="$(<"$ExcludesFolder"/excludes-filtered.list)"
 
 # Workable Excludes File
-  FedoraExcludesList_Filtered2="$(<$ExcludesFolder/excludes-filtered2.list)"
+  FedoraExcludesList_Filtered2="$(<"$ExcludesFolder"/excludes-filtered2.list)"
 
 # Workable Excludes File - With Commas
-  FedoraExcludesList_Filtered2_Commas="$(<$ExcludesFolder/excludes-filtered2-commas.list)"
+  FedoraExcludesList_Filtered2_Commas="$(<"$ExcludesFolder"/excludes-filtered2-commas.list)"
 }
 
 
